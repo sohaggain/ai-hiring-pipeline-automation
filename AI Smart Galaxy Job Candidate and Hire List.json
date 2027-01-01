@@ -787,7 +787,7 @@
     },
     {
       "parameters": {
-        "sendTo": "=sohaggain650@gmail.com",
+        "sendTo": "=you@example.com",
         "subject": "=RE:  {{ $('OpenAI').item.json.message.content.job }} Position",
         "emailType": "text",
         "message": "=Hey {{ $json['First Name'] }},\n\nThanks for applying for the {{ $('OpenAI').item.json.message.content.job }} position at company XYZ! The next steps are to fill out our onboarding forms here:\nhttps://n8n.srv1106977.hstgr.cloud/form-test/40fec913-5336-4377-98b0-4d381789d589\n\nPlease enter in the code:\n{{ $json.Code }}\n\nBest,\nSohag",
@@ -811,7 +811,7 @@
     },
     {
       "parameters": {
-        "sendTo": "=jccatliff@gmail.com",
+        "sendTo": "=owner@example.com",
         "subject": "=RE:{{ $('Webhook').item.json.body.rowValues[0]['2'] }} Next Steps | Test",
         "emailType": "text",
         "message": "=Hey {{ $('Webhook').item.json.body.rowValues[0]['0'] }},\n\nThanks for finishing our onboarding. Everything looks great. The next steps are to complete a video editing test. Please submit your results here:\nhttps://n8n.srv1106977.hstgr.cloud/form-test/781d7518-0e91-40a3-9f58-b33609a78760\n\n//Here are the requirements\n1. Make sure to upload your results to Google Drive\n2. Make sure to set the link to public so I can view it\n\nPlease enter in the code:\n{{ $('Webhook').item.json.body.rowValues[0]['18'] }}\n\nBest,\nAI Smart Galaxy",
@@ -835,7 +835,7 @@
     },
     {
       "parameters": {
-        "sendTo": "=jccatliff@gmail.com",
+        "sendTo": "=owner@example.com",
         "subject": "=RE:{{ $('Webhook').item.json.body.rowValues[0]['2'] }} Next Steps | Test",
         "emailType": "text",
         "message": "=Hey {{ $('Webhook').item.json.body.rowValues[0]['0'] }},\n\nThanks for finishing our test. The results look great. The next step is to schedule an interview. Here's my calendar:\nhttps://cal.com/ai-smart-galaxy-vegjw5/15min?code={{ $('Webhook').item.json.body.rowValues[0]['18'] }}\n\nBest,\nAI Smart Galaxy",
@@ -888,7 +888,7 @@
     },
     {
       "parameters": {
-        "sendTo": "=jccatliff@gmail.com",
+        "sendTo": "=owner@example.com",
         "subject": "=RE:{{ $('Webhook').item.json.body.rowValues[0]['2'] }} Next Steps | Test",
         "emailType": "text",
         "message": "=Hey {{ $('Webhook').item.json.body.rowValues[0]['0'] }},\n\nThanks for inquiring with our position. Unfortunately, it's not the right fit at this time. All the best,\n\nAI Smart Galaxy",
